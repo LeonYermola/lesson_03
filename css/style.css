@@ -1,0 +1,54 @@
+@import url(reset.css);
+h1 {
+    color: yellow;
+}
+.menu-item {
+    color: red;
+}
+.main-text > p {
+    color: green;
+}
+.main-text p + p {
+    color: violet;
+}
+
+p span {
+    color: blue;
+}
+.lang {
+    color: yellowgreen;
+}
+.lang ~ p {
+    color: aquamarine;
+}
+h2 {
+    color: brown;
+}
+
+[class*="ukr-item"] {
+    color: #540739;
+}
+
+#history {
+    color: magenta;
+}
+
+.content-text-kitchen,
+.content-text-culture {
+    color: mediumspringgreen;
+}
+.content-text-travel {
+    color: bisque;
+}
+.travel-item + li {
+    color: blue;
+}
+.travel-subitem {
+    color: chartreuse;
+}
+.travel-item {
+    color: orange;
+}
+.top {
+    color: red;
+}
